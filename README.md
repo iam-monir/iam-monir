@@ -179,10 +179,10 @@ Hi, I'm **Monir**, an aspiring **AI/ML Engineer and Data Science practitioner** 
 
 <p align="center">
   <a href="https://github.com/iam-monir">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=iam-monir&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Monir's GitHub statistics" />
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=iam-monir&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Monir's GitHub statistics" />
   </a>
   <a href="https://github.com/iam-monir">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-monir&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=iam-monir&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
   </a>
 </p>
 <p align="center">
