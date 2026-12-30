@@ -177,25 +177,17 @@ Hi, I'm **Monir**, an aspiring **AI/ML Engineer and Data Science practitioner** 
 
 ## GitHub at a Glance
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="middle">
-      <a href="https://github.com/iam-monir">
-        <img height="145" src="https://github-readme-stats-eight-theta.vercel.app/api?username=iam-monir&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Monir's GitHub statistics" />
-      </a>
-    </td>
-    <td width="33%" align="center" valign="middle">
-      <a href="https://github.com/iam-monir">
-        <img height="145" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=iam-monir&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-      </a>
-    </td>
-    <td width="34%" align="center" valign="middle">
-      <a href="https://github.com/iam-monir">
-        <img height="145" src="https://streak-stats.demolab.com?user=iam-monir&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/iam-monir">
+    <img height="145" src="https://github-readme-stats-eight-theta.vercel.app/api?username=iam-monir&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Monir's GitHub statistics" />
+  </a>
+  <a href="https://github.com/iam-monir">
+    <img height="145" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=iam-monir&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+  </a>
+  <a href="https://github.com/iam-monir">
+    <img height="145" src="https://streak-stats.demolab.com?user=iam-monir&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  </a>
+</div>
 
 ---
 
